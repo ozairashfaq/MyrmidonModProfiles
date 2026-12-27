@@ -1,0 +1,8 @@
+obj/
+bin/
+__pycache__/
+*.exe
+*.zip
+# The mod list the tests read: private
+src/tests/mods.json
+src/data/

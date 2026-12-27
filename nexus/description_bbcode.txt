@@ -1,0 +1,61 @@
+[size=5][b]Description[/b][/size]
+Myrmidon's Mod Profiles lets you keep several Bannerlord mod setups side by side and switch between them in a few clicks. Each profile remembers its own mods, load order and mod versions, and can have its own saves, so the game's load screen only shows the campaigns that belong to it.
+
+It's made for anyone who plays a total conversion one day and something closer to vanilla the next, and doesn't want to change a long mod list by hand each time.
+
+[size=5][b]Installation instructions[/b][/size]
+[list=1]
+[*]Start the game's launcher once if you never have, then close it.
+[*]Unpack the whole zip into a folder that can stay, such as C:\Games\ModProfiles. Don't use Program Files, Documents or the game's Modules folder.
+[*]Open ModProfiles.exe. If it doesn't find your game, press the cog at the top and choose the folder.
+[*]Press New to save your current mod list as your first profile. A Vanilla profile is made for you.
+[*]If you want separate saves, turn off Steam Cloud for Bannerlord first (Steam > right-click the game > Properties > General). Then press "Give each its own saves".
+[/list]
+[b]If Windows blocks it:[/b] Windows may warn about an unknown publisher, because the program isn't signed. If "Controlled folder access" is on in Windows Security, it also stops the program from changing your mod list and saves. The program notices this and shows you how to allow it.
+
+[b]To update:[/b] close the program and replace ModProfiles.exe. Keep the "data" folder beside it, because your profiles are in there.
+
+[b]Check your download[/b]
+The SHA-256 of Myrmidons-Mod-Profiles-1.0.zip is:
+[code]de8266476276898678672d19f7ebbfbb3bac08a6b8484c040dee811211711bc2[/code]
+To compare it, open PowerShell in your download folder and run:
+[code]Get-FileHash *Mod*Profiles*.zip[/code]
+[url=https://www.virustotal.com/gui/file/de8266476276898678672d19f7ebbfbb3bac08a6b8484c040dee811211711bc2]VirusTotal scan of this file[/url]
+
+This page on Nexus Mods is the only place I publish it.
+
+[size=5][b]Main features[/b][/size]
+[list]
+[*]Switch your mod list and load order in one go, with a backup made before every switch
+[*]Separate saves for each profile, if you want them
+[*]Play straight from the program, without going through the launcher
+[*]Reorder mods by dragging, following the same load order rules as the launcher
+[*]Keep several versions of the same mod, such as Harmony, and choose one per profile (not for Steam Workshop mods)
+[*]Search a long mod list
+[*]See the details of a save, and which mods changed since you made it
+[*]Delete old saves, or a whole campaign at once. They go to the Recycle Bin
+[*]Copy, rename, pin and reorder profiles
+[*]Nothing is saved until you press Save, so you can try things safely
+[/list]
+
+[size=5][b]Requirements[/b][/size]
+[list]
+[*]Windows 10 or 11 (nothing else to install on an up-to-date system)
+[*]Mount & Blade II: Bannerlord. Made and tested with version 1.5.7 on Steam
+[/list]
+[b]Good to know[/b]
+[list]
+[*]Epic, GOG and Xbox versions are untested. You may have to choose the game folder yourself.
+[*]Close the game and its launcher before you switch.
+[*]If you use BLSE, press Switch and then start the game through BLSE as usual. The Play button doesn't use BLSE.
+[*]It changes the singleplayer mod list only.
+[*]It doesn't download mods, and it doesn't connect to the internet by itself.
+[*]Please keep your own copy of saves you really care about.
+[/list]
+
+[size=5][b]Shout outs[/b][/size]
+Thanks to TaleWorlds for the game, and to every mod author who makes a long mod list worth managing.
+
+The program, its artwork and this page were made with generative AI (Claude), based on my ideas and tested by me.
+
+If it saves you some time, you can say thanks on [url=https://ko-fi.com/myrmidon97]Ko-fi[/url].
